@@ -4,7 +4,7 @@ Proyecto final de Análisis y Diseño de Sistemas (Período 2026-2) — Institut
 
 ## Integrantes
 - Ismael Muñoz
-- Frank Ajila
+- Franklin Ajila
 
 ## Estructura del repositorio
 - `docs/`: Documento final en PDF (`Equipo_Tiendita_EntregaFinal.pdf`).
