@@ -1,4 +1,4 @@
-# Tiendita — Sistema de Gestión de Inventario, Caducidad y Rotación Comercial
+# Tiendita — Sistema de Gestión de Inventario, Caducidad y Rotación Comercial por Franklin Ajila
 
 Proyecto final de Análisis y Diseño de Sistemas (Período 2026-2) — Instituto Superior Tecnológico de Turismo y Patrimonio Yavirac.
 
